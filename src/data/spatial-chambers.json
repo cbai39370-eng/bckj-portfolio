@@ -116,32 +116,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "Rust 编译器最新优化：无开销抽象与跨架构编译提速实战",
-        "summary": "HackerNews 社区热榜头条（得分 59）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #59★ ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "Claude and I found a dwarf planet candidate 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 266）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #266★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "寰宇观察：关于 Attention Kmart shoppers – music played over the store PA 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 134）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #134★ ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "寰宇观察：关于 Sudoku's Hidden Rule 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 93）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #93★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.attentionshoppers.net/"
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "Antigravity 被封号了",
-        "summary": "来自国内极客社区的热议思潮（讨论度 62 节点：程序员）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 62 条热议 ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "关于“婚姻和性义务”",
+        "summary": "来自国内极客社区的热议思潮（讨论度 70 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 70 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1260571"
+        "url": "https://www.v2ex.com/t/1260825"
       },
       {
         "categoryId": "observatory",
@@ -156,32 +156,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "Gmail \"Send as\" ends January 2027 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 357）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #357★ ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "If you want failover to work well, use it often 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 365）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #365★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "寰宇观察：关于 PocketBase has moved off GitHub 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 263）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #263★ ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "寰宇观察：关于 Post-quantum encryption adoption 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 194）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #194★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+        "url": "https://radar.cloudflare.com/post-quantum"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法",
-        "summary": "来自国内极客社区的热议思潮（讨论度 34 节点：程序员）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 34 条热议 ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "开智以后绝对不会买的衣服是什么",
+        "summary": "来自国内极客社区的热议思潮（讨论度 70 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 70 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1260584"
+        "url": "https://www.v2ex.com/t/1260826"
       },
       {
         "categoryId": "observatory",
@@ -196,32 +196,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "AI 开发前端感觉电脑 32G 内存都不太够用，日常 90%+以上，大佬们有哪些使用优化经验可以分享吗？",
-        "summary": "来自国内极客社区的热议思潮（讨论度 18 节点：问与答）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 18 条热议 ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+        "summary": "来自国内极客社区的热议思潮（讨论度 73 节点：问与答）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 73 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1260562"
+        "url": "https://www.v2ex.com/t/1260817"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "极客首发：I made a tiny live replica of SFO",
-        "summary": "HackerNews 社区热榜头条（得分 384）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #384★ ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "寰宇观察：关于 Ozempic indirectly boosts fertility, causing surprise pregnancies 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 110）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #110★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://tinysfo.com/"
+        "url": "https://health.clevelandclinic.org/ozempic-babies"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "买了 gemini pro 年会员，我后悔了。",
-        "summary": "来自国内极客社区的热议思潮（讨论度 31 节点：程序员）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 31 条热议 ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
+        "summary": "来自国内极客社区的热议思潮（讨论度 68 节点：推广）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 68 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1260623"
+        "url": "https://www.v2ex.com/t/1260821"
       },
       {
         "categoryId": "observatory",
@@ -236,32 +236,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 08:30 UTC",
-        "title": "多模态推演能否构建真正的“物理闭环密室”？",
-        "summary": "实测最新前沿大模型在多重伪解答架构中的表现：虽然能瞬间生成海量障眼法，但在微观物理材质力学与时间线交叉口供的精确剪裁上，人类本格心机依然是不可替代的胜负手。",
-        "specTag": "[ 深度内参: 密室闭环逻辑 ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
+        "summary": "来自国内极客社区的热议思潮（讨论度 70 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 70 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://bckj.site"
+        "url": "https://www.v2ex.com/t/1260812"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "寰宇观察：关于 The importance of understanding what the fuck is going on 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 255）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #255★ ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "寰宇观察：关于 Self-hosted software development factory 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 111）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #111★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://blog.jsbarretto.com/post/understanding"
+        "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 05:44 UTC",
-        "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
-        "summary": "来自国内极客社区的热议思潮（讨论度 26 节点：Google）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 26 条热议 ]",
+        "time": "今日发布 // 06:21 UTC",
+        "title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
+        "summary": "来自国内极客社区的热议思潮（讨论度 68 节点：分享创造）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 68 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1260659"
+        "url": "https://www.v2ex.com/t/1260856"
       }
     ],
     "categories": [
@@ -370,7 +370,7 @@
       },
       {
         "url": "https://github.com/processing/p5.js",
-        "badge": "创意开源 · 24.4k★",
+        "badge": "创意开源 · 24.5k★",
         "badgeClass": "is-codepen",
         "rank": "开源力场实验室",
         "title": "p5.js // 创意力场实验室",
@@ -957,7 +957,7 @@
       {
         "name": "Ghidra // 软件逆向工程反编译架构",
         "desc": "由美国国家安全局开源的强大逆向工程套件。支持 x86/ARM/MIPS 全指令集反汇编与 C 语言高阶代码反编译还原。",
-        "badge": "逆向兵刃 · 101.6k★",
+        "badge": "逆向兵刃 · 101.7k★",
         "categoryId": "geek",
         "url": "https://github.com/NationalSecurityAgency/ghidra",
         "launchText": "探查源码 ➔",
