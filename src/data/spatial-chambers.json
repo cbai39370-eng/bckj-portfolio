@@ -116,32 +116,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "Prelude 9B open European model 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 743）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #743★ ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "An OS with no threads: The Actor Model 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 98）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #98★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://openeurollm.eu/blog/prelude-announcement"
+        "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "寰宇观察：关于 NixOS 26.11 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 311）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #311★ ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "寰宇观察：关于 How I almost found the eMudhra d=4 Private Key 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 167）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #167★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "是否要离婚",
-        "summary": "来自国内极客社区的热议思潮（讨论度 489 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 489 条热议 ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "年轻人的第一套房交作业！",
+        "summary": "来自国内极客社区的热议思潮（讨论度 180 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 180 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1261774"
+        "url": "https://www.v2ex.com/t/1262135"
       },
       {
         "categoryId": "observatory",
@@ -156,32 +156,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 128）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #128★ ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "技术思潮：What non-AI products are you working on?",
+        "summary": "HackerNews 社区热榜头条（得分 12）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #12★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+        "url": "https://news.ycombinator.com/item?id=50760079"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "寰宇观察：关于 macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 126）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #126★ ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "寰宇观察：关于 Keeping HTTPS Connections Safe in Chrome 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 322）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #322★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "还有未来吗？",
-        "summary": "来自国内极客社区的热议思潮（讨论度 107 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 107 条热议 ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "被阿里云封了，不光是封实例，账号也永封",
+        "summary": "来自国内极客社区的热议思潮（讨论度 97 节点：云计算）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 97 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1261839"
+        "url": "https://www.v2ex.com/t/1262024"
       },
       {
         "categoryId": "observatory",
@@ -196,32 +196,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "How Far Behind Are Open-Weight Models? 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 465）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #465★ ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "How far behind are open-weight models? 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 706）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #706★ ]",
         "linkText": "展开深度内参 ↳",
         "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 20:13 UTC",
-        "title": "寰宇观察：关于 The end of freelance web development 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 154）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #154★ ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "寰宇观察：关于 Avoiding embarrassment is getting expensive 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 167）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #167★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
+        "url": "https://tornikeo.com/avoiding-embarrassment/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "公务员原来不能编程接私活啊",
-        "summary": "来自国内极客社区的热议思潮（讨论度 107 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 107 条热议 ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "又要到周末了，大家周末又啥安排",
+        "summary": "来自国内极客社区的热议思潮（讨论度 80 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 80 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1261765"
+        "url": "https://www.v2ex.com/t/1262079"
       },
       {
         "categoryId": "observatory",
@@ -236,32 +236,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "Rex is now available to everyone 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 571）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #571★ ]",
+        "time": "今日发布 // 08:30 UTC",
+        "title": "多模态推演能否构建真正的“物理闭环密室”？",
+        "summary": "实测最新前沿大模型在多重伪解答架构中的表现：虽然能瞬间生成海量障眼法，但在微观物理材质力学与时间线交叉口供的精确剪裁上，人类本格心机依然是不可替代的胜负手。",
+        "specTag": "[ 深度内参: 密室闭环逻辑 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
+        "url": "https://bckj.site"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 20:13 UTC",
-        "title": "寰宇观察：关于 Amber Eye: a Slay the Spire engine approaching top-level play 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 68）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #68★ ]",
+        "time": "今日发布 // 23:53 UTC",
+        "title": "寰宇观察：关于 NixOS 26.11 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 311）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #311★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://8e9f.github.io/amber_eye/"
+        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 23:53 UTC",
-        "title": "现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？",
-        "summary": "来自国内极客社区的热议思潮（讨论度 93 节点：创业组队）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 93 条热议 ]",
+        "time": "今日发布 // 13:01 UTC",
+        "title": "Token 滞销，领福利啦！",
+        "summary": "来自国内极客社区的热议思潮（讨论度 77 节点：推广）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 77 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1261828"
+        "url": "https://www.v2ex.com/t/1262104"
       }
     ],
     "categories": [
@@ -370,7 +370,7 @@
       },
       {
         "url": "https://github.com/lemomo-ai/lemo-opuscar",
-        "badge": "创意开源 · 24.9k★",
+        "badge": "创意开源 · 25.3k★",
         "badgeClass": "is-codepen",
         "rank": "开源力场实验室",
         "title": "lemo-opuscar // 创意力场实验室",
@@ -949,7 +949,7 @@
       {
         "name": "Spotube // 纯净流媒体音乐客户端",
         "desc": "纯净轻量开源流媒体音乐客户端，利用开放 API 获取无损音频流，桌面与移动双端通吃，内存占用极低。",
-        "badge": "天籁之源 · 51.1k★",
+        "badge": "天籁之源 · 51.2k★",
         "categoryId": "audio",
         "url": "https://github.com/team-spotube/spotube",
         "launchText": "探查源码 ➔",
