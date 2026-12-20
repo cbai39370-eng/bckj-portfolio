@@ -116,6 +116,126 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "Don't pay Claude API rates 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 525）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #525★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      },
+      {
+        "categoryId": "global",
+        "category": "寰宇前沿 // GLOBAL TECH",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "寰宇观察：关于 Claudnt: A chatbot that refuses every request 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 131）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #131★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.daniellitt.com/research-preview/"
+      },
+      {
+        "categoryId": "domestic",
+        "category": "极客生态 // DOMESTIC DEV",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "[求助] 先接受保底 Offer，还是继续等机会",
+        "summary": "来自国内极客社区的热议思潮（讨论度 54 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 54 条热议 ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.v2ex.com/t/1265894"
+      },
+      {
+        "categoryId": "observatory",
+        "category": "视界暗线 // OBSERVATORY",
+        "time": "今日发布 // 04:00 UTC",
+        "title": "Keycloak authentication bypass/account takeover 重大安全漏洞预警与防御拓扑",
+        "summary": "HackerNews 社区热榜头条（得分 305）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #305★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+      },
+      {
+        "categoryId": "ai",
+        "category": "智子推演 // AI & PARADOX",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 26）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #26★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+      },
+      {
+        "categoryId": "global",
+        "category": "寰宇前沿 // GLOBAL TECH",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "行业观察：Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "summary": "HackerNews 社区热榜头条（得分 1184）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #1184★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://news.ycombinator.com/item?id=50968353"
+      },
+      {
+        "categoryId": "domestic",
+        "category": "极客生态 // DOMESTIC DEV",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "@88.com 完美邮箱即将停止运营",
+        "summary": "来自国内极客社区的热议思潮（讨论度 36 节点：分享发现）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 36 条热议 ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.v2ex.com/t/1265888"
+      },
+      {
+        "categoryId": "observatory",
+        "category": "视界暗线 // OBSERVATORY",
+        "time": "今日发布 // 20:13 UTC",
+        "title": "网络探秘：NSA advises immediate transition to post-quantum cryptography 背后的隐秘协议与数字线索",
+        "summary": "HackerNews 社区热榜头条（得分 1037）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #1037★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      },
+      {
+        "categoryId": "ai",
+        "category": "智子推演 // AI & PARADOX",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "City Wikis could make the internet kinda fun again 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 210）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #210★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
+      },
+      {
+        "categoryId": "global",
+        "category": "寰宇前沿 // GLOBAL TECH",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "寰宇观察：关于 What code looks like when you're blind 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 255）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #255★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html"
+      },
+      {
+        "categoryId": "domestic",
+        "category": "极客生态 // DOMESTIC DEV",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "大家跑本地模型吗？",
+        "summary": "来自国内极客社区的热议思潮（讨论度 34 节点：Local LLM）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 34 条热议 ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.v2ex.com/t/1265956"
+      },
+      {
+        "categoryId": "observatory",
+        "category": "视界暗线 // OBSERVATORY",
+        "time": "今日发布 // 06:57 UTC",
+        "title": "网络探秘：1Password Security Incident 背后的隐秘协议与数字线索",
+        "summary": "HackerNews 社区热榜头条（得分 1331）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #1331★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+      },
+      {
+        "categoryId": "ai",
+        "category": "智子推演 // AI & PARADOX",
         "time": "今日发布 // 08:30 UTC",
         "title": "多模态推演能否构建真正的“物理闭环密室”？",
         "summary": "实测最新前沿大模型在多重伪解答架构中的表现：虽然能瞬间生成海量障眼法，但在微观物理材质力学与时间线交叉口供的精确剪裁上，人类本格心机依然是不可替代的胜负手。",
@@ -136,132 +256,12 @@
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 03:56 UTC",
-        "title": "没想到过去一年多老婆一直在和闺蜜蛐蛐我，想离婚了。",
-        "summary": "来自国内极客社区的热议思潮（讨论度 133 节点：情感问题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 133 条热议 ]",
+        "time": "今日发布 // 03:45 UTC",
+        "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+        "summary": "来自国内极客社区的热议思潮（讨论度 26 节点：Claude）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 26 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1265743"
-      },
-      {
-        "categoryId": "observatory",
-        "category": "视界暗线 // OBSERVATORY",
-        "time": "今日发布 // 04:00 UTC",
-        "title": "Keycloak authentication bypass/account takeover 重大安全漏洞预警与防御拓扑",
-        "summary": "HackerNews 社区热榜头条（得分 305）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #305★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
-      },
-      {
-        "categoryId": "ai",
-        "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 07:15 UTC",
-        "title": "推理模型时代：从盲目补全到本格长链条自我证伪",
-        "summary": "深度剖析 DeepSeek-R1 与 o1 类长思考模型的拓扑结构：大模型首次具备了推翻自身第一假设并回溯验证的能力，如同侦探在案发现场推演多条死胡同后的绝地反击。",
-        "specTag": "[ 技术突破: 思考模型自我回溯 ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://news.ycombinator.com"
-      },
-      {
-        "categoryId": "global",
-        "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 03:56 UTC",
-        "title": "寰宇观察：关于 Anna's Archive Torrent Swarm Triage 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 946）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #946★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://project-elyx.github.io/ATor/"
-      },
-      {
-        "categoryId": "domestic",
-        "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 03:56 UTC",
-        "title": "每天看那么多人吹 vibecoding，是无脑吹还是真的很厉害？",
-        "summary": "来自国内极客社区的热议思潮（讨论度 64 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 64 条热议 ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1265810"
-      },
-      {
-        "categoryId": "observatory",
-        "category": "视界暗线 // OBSERVATORY",
-        "time": "今日发布 // 20:13 UTC",
-        "title": "网络探秘：NSA advises immediate transition to post-quantum cryptography 背后的隐秘协议与数字线索",
-        "summary": "HackerNews 社区热榜头条（得分 1037）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #1037★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-      },
-      {
-        "categoryId": "ai",
-        "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 06:40 UTC",
-        "title": "Agentic Coding 范式转移：写代码已演变为系统架构博弈",
-        "summary": "当 AI 助手能自主分析数十万行跨模块依赖并执行精准重构，程序员的核心竞争力正在从语法敲击彻底迁徙为逻辑裁决与本格审美鉴赏。",
-        "specTag": "[ 范式转移: 智能体系统裁决 ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://github.com/trending"
-      },
-      {
-        "categoryId": "global",
-        "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 03:56 UTC",
-        "title": "寰宇观察：关于 Muse Glimmer 1.5 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 380）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #380★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://dev.meta.ai/models/muse-glimmer"
-      },
-      {
-        "categoryId": "domestic",
-        "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 03:56 UTC",
-        "title": "野心勃勃的计划，我要做一个全新的移动端操作系统，做华为也没做到的事。",
-        "summary": "来自国内极客社区的热议思潮（讨论度 53 节点：分享创造）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 53 条热议 ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1265693"
-      },
-      {
-        "categoryId": "observatory",
-        "category": "视界暗线 // OBSERVATORY",
-        "time": "今日发布 // 06:57 UTC",
-        "title": "网络探秘：1Password Security Incident 背后的隐秘协议与数字线索",
-        "summary": "HackerNews 社区热榜头条（得分 1331）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #1331★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
-      },
-      {
-        "categoryId": "ai",
-        "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 04:00 UTC",
-        "title": "Gmail \"Send as\" for third-party accounts is staying 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 109）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #109★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://support.google.com/mail/answer/17101213?hl=en"
-      },
-      {
-        "categoryId": "global",
-        "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 03:56 UTC",
-        "title": "寰宇观察：关于 Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 77）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #77★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
-      },
-      {
-        "categoryId": "domestic",
-        "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 03:56 UTC",
-        "title": "通过苹果那个限制转区的新闻才知道，原来这么多人一个 ID 来回切地区啊，不应该是一个地区一个账号吗",
-        "summary": "来自国内极客社区的热议思潮（讨论度 42 节点：Apple）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 42 条热议 ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1265674"
+        "url": "https://www.v2ex.com/t/1265904"
       }
     ],
     "categories": [
@@ -298,7 +298,7 @@
     "gems": [
       {
         "url": "https://github.com/lemomo-ai/lemo-opuscar",
-        "badge": "创意开源 · 30.9k★",
+        "badge": "创意开源 · 31.1k★",
         "badgeClass": "is-codepen",
         "rank": "开源力场实验室",
         "title": "lemo-opuscar // 创意力场实验室",
@@ -940,7 +940,7 @@
       {
         "name": "Awesome-Hacking // 极客开源神兵",
         "desc": "Awesome-Hacking // 极客网络抓包嗅探与逆向架构调试台，深入协议底层。",
-        "badge": "逆向兵刃 · 128.6k★",
+        "badge": "逆向兵刃 · 128.7k★",
         "categoryId": "geek",
         "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
         "launchText": "探查源码 ➔",
@@ -976,7 +976,7 @@
       {
         "name": "Ghidra // 软件逆向工程反编译架构",
         "desc": "由美国国家安全局开源的强大逆向工程套件。支持 x86/ARM/MIPS 全指令集反汇编与 C 语言高阶代码反编译还原。",
-        "badge": "逆向兵刃 · 103.4k★",
+        "badge": "逆向兵刃 · 103.5k★",
         "categoryId": "geek",
         "url": "https://github.com/NationalSecurityAgency/ghidra",
         "launchText": "探查源码 ➔",
