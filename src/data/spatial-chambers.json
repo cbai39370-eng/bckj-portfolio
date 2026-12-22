@@ -116,32 +116,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 261）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #261★ ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 307）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #307★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "寰宇观察：关于 Goodbye, Anthropic 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 517）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #517★ ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "寰宇观察：关于 \"I can't give you that tokenizer\" 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 1425）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #1425★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://verne.sh/goodbye-anthropic/"
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "Anthropic 一出事，站里都静悄悄？",
-        "summary": "来自国内极客社区的热议思潮（讨论度 77 节点：Claude）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 77 条热议 ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "20261221 WORLD",
+        "summary": "来自国内极客社区的热议思潮（讨论度 171 节点：WORLD）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 171 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1266041"
+        "url": "https://www.v2ex.com/t/1266421"
       },
       {
         "categoryId": "observatory",
@@ -156,32 +156,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "EY study: 58% employees say checking the output of AI agents takes more effort 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 73）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #73★ ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 251）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #251★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "寰宇观察：关于 Multiple Bangladeshi banks suspend digital services to address cyberattack risks 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 23）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #23★ ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "寰宇观察：关于 Sitting Congress members have ties to Anthropic 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 183）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #183★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
+        "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜",
-        "summary": "来自国内极客社区的热议思潮（讨论度 75 节点：分享创造）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 75 条热议 ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "年底最让人感动的 prompt",
+        "summary": "来自国内极客社区的热议思潮（讨论度 132 节点：分享发现）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 132 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1266151"
+        "url": "https://www.v2ex.com/t/1266501"
       },
       {
         "categoryId": "observatory",
@@ -196,32 +196,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-        "summary": "来自国内极客社区的热议思潮（讨论度 48 节点：OpenAI）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 48 条热议 ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "闲鱼买 AirPods Pro 3 遇假，感叹现在的造假水平之高。",
+        "summary": "来自国内极客社区的热议思潮（讨论度 67 节点：分享发现）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 67 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1266069"
+        "url": "https://www.v2ex.com/t/1266287"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "寰宇观察：关于 I got a live feed of everyone's Gemini chat titles 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 558）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #558★ ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "寰宇观察：关于 Kimi K3.2 Flash 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 348）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #348★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "银河定投纳指和买红利低波 ETF 的神，股票也有免 5 的",
-        "summary": "来自国内极客社区的热议思潮（讨论度 51 节点：推广）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 51 条热议 ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "考研失败了,我该怎么办",
+        "summary": "来自国内极客社区的热议思潮（讨论度 105 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 105 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1266150"
+        "url": "https://www.v2ex.com/t/1266312"
       },
       {
         "categoryId": "observatory",
@@ -246,22 +246,22 @@
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "寰宇观察：关于 Japan's smartphone act at one year: app fees fall, 4% switched browser or search 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 94）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #94★ ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "寰宇观察：关于 Opus 5.6 and Sonnet 5.6 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 1089）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #1089★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 04:04 UTC",
-        "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
-        "summary": "来自国内极客社区的热议思潮（讨论度 50 节点：OpenAI）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 50 条热议 ]",
+        "time": "今日发布 // 05:39 UTC",
+        "title": "为什么非要用顶级模型？",
+        "summary": "来自国内极客社区的热议思潮（讨论度 92 节点：程序员）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 92 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1266158"
+        "url": "https://www.v2ex.com/t/1266504"
       }
     ],
     "categories": [
@@ -298,7 +298,7 @@
     "gems": [
       {
         "url": "https://github.com/lemomo-ai/lemo-opuscar",
-        "badge": "创意开源 · 31.4k★",
+        "badge": "创意开源 · 31.8k★",
         "badgeClass": "is-codepen",
         "rank": "开源力场实验室",
         "title": "lemo-opuscar // 创意力场实验室",
@@ -976,7 +976,7 @@
       {
         "name": "Ghidra // 软件逆向工程反编译架构",
         "desc": "由美国国家安全局开源的强大逆向工程套件。支持 x86/ARM/MIPS 全指令集反汇编与 C 语言高阶代码反编译还原。",
-        "badge": "逆向兵刃 · 103.6k★",
+        "badge": "逆向兵刃 · 103.7k★",
         "categoryId": "geek",
         "url": "https://github.com/NationalSecurityAgency/ghidra",
         "launchText": "探查源码 ➔",
