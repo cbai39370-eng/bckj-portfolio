@@ -116,32 +116,72 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 04:57 UTC",
-        "title": "Opus 5.6 passes Opus 5.5 as most condescending model 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 333）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #333★ ]",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "Open-source AI backers are organizing for a Washington fight 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 1237）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #1237★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 04:57 UTC",
-        "title": "寰宇观察：关于 A sonnet for another machine 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 211）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #211★ ]",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "寰宇观察：关于 What's New in Ruby 4.1 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 54）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #54★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        "url": "https://nithinbekal.com/posts/ruby-4-1/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 04:57 UTC",
-        "title": "A6API：每天可领 1000 万 token，万家商家比价，留言 ID 再加 1000 万",
-        "summary": "来自国内极客社区的热议思潮（讨论度 342 节点：推广）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 342 条热议 ]",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "人一定要结婚吗？",
+        "summary": "来自国内极客社区的热议思潮（讨论度 191 节点：情感问题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 191 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1266936"
+        "url": "https://www.v2ex.com/t/1267444"
+      },
+      {
+        "categoryId": "observatory",
+        "category": "视界暗线 // OBSERVATORY",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "网络探秘：Zerotier Data Security Incident 背后的隐秘协议与数字线索",
+        "summary": "HackerNews 社区热榜头条（得分 36）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #36★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+      },
+      {
+        "categoryId": "ai",
+        "category": "智子推演 // AI & PARADOX",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "Getting Started with Open Models 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 842）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #842★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      },
+      {
+        "categoryId": "global",
+        "category": "寰宇前沿 // GLOBAL TECH",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "寰宇观察：关于 Backdoor in upstream anacron since Dec 2025 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 410）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #410★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      {
+        "categoryId": "domestic",
+        "category": "极客生态 // DOMESTIC DEV",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "2026 年底，还有人用 intel 的 mac 吗",
+        "summary": "来自国内极客社区的热议思潮（讨论度 83 节点：MacBook Pro）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 83 条热议 ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.v2ex.com/t/1267280"
       },
       {
         "categoryId": "observatory",
@@ -156,32 +196,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 08:30 UTC",
-        "title": "多模态推演能否构建真正的“物理闭环密室”？",
-        "summary": "实测最新前沿大模型在多重伪解答架构中的表现：虽然能瞬间生成海量障眼法，但在微观物理材质力学与时间线交叉口供的精确剪裁上，人类本格心机依然是不可替代的胜负手。",
-        "specTag": "[ 深度内参: 密室闭环逻辑 ]",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "A full 0-click AirDrop chain from a TLS bug 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 202）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #202★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://bckj.site"
+        "url": "https://calif.io/research/airdrop"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
         "time": "今日发布 // 04:57 UTC",
-        "title": "寰宇观察：关于 We are entering the software singularity 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 532）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #532★ ]",
+        "title": "寰宇观察：关于 A sonnet for another machine 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 211）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #211★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 04:57 UTC",
-        "title": "两个月前还在劝大家别换车，昨天老婆给我换了辆 SU7",
-        "summary": "来自国内极客社区的热议思潮（讨论度 195 节点：汽车）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 195 条热议 ]",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？",
+        "summary": "来自国内极客社区的热议思潮（讨论度 68 节点：程序员）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 68 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1266945"
+        "url": "https://www.v2ex.com/t/1267393"
       },
       {
         "categoryId": "observatory",
@@ -196,72 +236,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 07:15 UTC",
-        "title": "推理模型时代：从盲目补全到本格长链条自我证伪",
-        "summary": "深度剖析 DeepSeek-R1 与 o1 类长思考模型的拓扑结构：大模型首次具备了推翻自身第一假设并回溯验证的能力，如同侦探在案发现场推演多条死胡同后的绝地反击。",
-        "specTag": "[ 技术突破: 思考模型自我回溯 ]",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "还是想不通中国企业为什么要开源大模型？",
+        "summary": "来自国内极客社区的热议思潮（讨论度 117 节点：问与答）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 117 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://news.ycombinator.com"
+        "url": "https://www.v2ex.com/t/1267256"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
         "time": "今日发布 // 04:57 UTC",
-        "title": "寰宇观察：关于 Shellvetica 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 991）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #991★ ]",
+        "title": "寰宇观察：关于 We are entering the software singularity 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 532）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #532★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://eieio.games/shellvetica/"
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 04:57 UTC",
-        "title": "6.3Astra 你们都用哪个推理档位？",
-        "summary": "来自国内极客社区的热议思潮（讨论度 68 节点：OpenAI）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 68 条热议 ]",
+        "time": "今日发布 // 04:44 UTC",
+        "title": "你在现在的公司工作多久了？请了几次假？都是为了什么？",
+        "summary": "来自国内极客社区的热议思潮（讨论度 48 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 48 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1267137"
-      },
-      {
-        "categoryId": "observatory",
-        "category": "视界暗线 // OBSERVATORY",
-        "time": "今日发布 // 06:57 UTC",
-        "title": "网络探秘：1Password Security Incident 背后的隐秘协议与数字线索",
-        "summary": "HackerNews 社区热榜头条（得分 1331）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #1331★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
-      },
-      {
-        "categoryId": "ai",
-        "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 06:40 UTC",
-        "title": "Agentic Coding 范式转移：写代码已演变为系统架构博弈",
-        "summary": "当 AI 助手能自主分析数十万行跨模块依赖并执行精准重构，程序员的核心竞争力正在从语法敲击彻底迁徙为逻辑裁决与本格审美鉴赏。",
-        "specTag": "[ 范式转移: 智能体系统裁决 ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://github.com/trending"
-      },
-      {
-        "categoryId": "global",
-        "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 04:57 UTC",
-        "title": "寰宇观察：关于 The PalmPilot was a software wonderland–no app store required 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 55）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #55★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
-      },
-      {
-        "categoryId": "domestic",
-        "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 04:57 UTC",
-        "title": "每天看广告领取「汽水音乐」的穷鬼 VIP，好屈辱",
-        "summary": "来自国内极客社区的热议思潮（讨论度 61 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 61 条热议 ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1267133"
+        "url": "https://www.v2ex.com/t/1267269"
       }
     ],
     "categories": [
@@ -298,7 +298,7 @@
     "gems": [
       {
         "url": "https://github.com/lemomo-ai/lemo-opuscar",
-        "badge": "创意开源 · 32.6k★",
+        "badge": "创意开源 · 33.1k★",
         "badgeClass": "is-codepen",
         "rank": "开源力场实验室",
         "title": "lemo-opuscar // 创意力场实验室",
@@ -940,7 +940,7 @@
       {
         "name": "Awesome-Hacking // 极客开源神兵",
         "desc": "Awesome-Hacking // 极客网络抓包嗅探与逆向架构调试台，深入协议底层。",
-        "badge": "逆向兵刃 · 129.0k★",
+        "badge": "逆向兵刃 · 129.1k★",
         "categoryId": "geek",
         "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
         "launchText": "探查源码 ➔",
@@ -967,7 +967,7 @@
       {
         "name": "Concat // 极客开源神兵",
         "desc": "Concat // 纯本地离线运行的生产力神兵，保障个人隐私与高速处理。",
-        "badge": "离线神兵 · 29.5k★",
+        "badge": "离线神兵 · 29.6k★",
         "categoryId": "local",
         "url": "https://github.com/jub0t/Concat",
         "launchText": "探查源码 ➔",
