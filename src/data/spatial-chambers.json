@@ -116,32 +116,72 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 08:30 UTC",
-        "title": "多模态推演能否构建真正的“物理闭环密室”？",
-        "summary": "实测最新前沿大模型在多重伪解答架构中的表现：虽然能瞬间生成海量障眼法，但在微观物理材质力学与时间线交叉口供的精确剪裁上，人类本格心机依然是不可替代的胜负手。",
-        "specTag": "[ 深度内参: 密室闭环逻辑 ]",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "Ladybird is now available for Windows 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 1023）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #1023★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://bckj.site"
+        "url": "https://ladybird.org/posts/windows-alpha/"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 05:01 UTC",
-        "title": "寰宇观察：关于 A 26-year-old glibc bug that gives you root without a password 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 897）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #897★ ]",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "寰宇观察：关于 Computer, Please 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 91）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #91★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        "url": "https://computerplease.dev/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 05:01 UTC",
-        "title": "夫妻异地，过年回哪里过年",
-        "summary": "来自国内极客社区的热议思潮（讨论度 159 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 159 条热议 ]",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "小孩和谁姓的问题",
+        "summary": "来自国内极客社区的热议思潮（讨论度 296 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 296 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1268535"
+        "url": "https://www.v2ex.com/t/1268790"
+      },
+      {
+        "categoryId": "observatory",
+        "category": "视界暗线 // OBSERVATORY",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "网络探秘：NIST – Cryptographic Algorithm Transitions 背后的隐秘协议与数字线索",
+        "summary": "HackerNews 社区热榜头条（得分 438）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #438★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions"
+      },
+      {
+        "categoryId": "ai",
+        "category": "智子推演 // AI & PARADOX",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "How LLMs work, an intuitive and visual guide 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 874）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #874★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.jonathanlhuang.com/llms/"
+      },
+      {
+        "categoryId": "global",
+        "category": "寰宇前沿 // GLOBAL TECH",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "寰宇观察：关于 Vegetables are now half as nutritious than 60 years ago 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 269）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #269★ ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+      },
+      {
+        "categoryId": "domestic",
+        "category": "极客生态 // DOMESTIC DEV",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "分享点好消息：要涨工资了！",
+        "summary": "来自国内极客社区的热议思潮（讨论度 181 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 181 条热议 ]",
+        "linkText": "展开深度内参 ↳",
+        "url": "https://www.v2ex.com/t/1268757"
       },
       {
         "categoryId": "observatory",
@@ -156,32 +196,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 07:15 UTC",
-        "title": "推理模型时代：从盲目补全到本格长链条自我证伪",
-        "summary": "深度剖析 DeepSeek-R1 与 o1 类长思考模型的拓扑结构：大模型首次具备了推翻自身第一假设并回溯验证的能力，如同侦探在案发现场推演多条死胡同后的绝地反击。",
-        "specTag": "[ 技术突破: 思考模型自我回溯 ]",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "Request Your Claude Data 引发 引发",
+        "summary": "HackerNews 社区热榜头条（得分 13）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #13★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://news.ycombinator.com"
+        "url": "https://declauding.org/"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
         "time": "今日发布 // 05:01 UTC",
-        "title": "寰宇观察：关于 I Can't Afford to Quit Facebook 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 23）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #23★ ]",
+        "title": "寰宇观察：关于 A 26-year-old glibc bug that gives you root without a password 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 897）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #897★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/"
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 05:01 UTC",
-        "title": "40 岁的职场老狗，我的幸与不幸。",
-        "summary": "来自国内极客社区的热议思潮（讨论度 92 节点：职场话题）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 92 条热议 ]",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "应该怎么样和低认知父母相处？",
+        "summary": "来自国内极客社区的热议思潮（讨论度 146 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 146 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1268499"
+        "url": "https://www.v2ex.com/t/1268918"
       },
       {
         "categoryId": "observatory",
@@ -196,72 +236,32 @@
       {
         "categoryId": "ai",
         "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 06:40 UTC",
-        "title": "Agentic Coding 范式转移：写代码已演变为系统架构博弈",
-        "summary": "当 AI 助手能自主分析数十万行跨模块依赖并执行精准重构，程序员的核心竞争力正在从语法敲击彻底迁徙为逻辑裁决与本格审美鉴赏。",
-        "specTag": "[ 范式转移: 智能体系统裁决 ]",
+        "time": "今日发布 // 08:30 UTC",
+        "title": "多模态推演能否构建真正的“物理闭环密室”？",
+        "summary": "实测最新前沿大模型在多重伪解答架构中的表现：虽然能瞬间生成海量障眼法，但在微观物理材质力学与时间线交叉口供的精确剪裁上，人类本格心机依然是不可替代的胜负手。",
+        "specTag": "[ 深度内参: 密室闭环逻辑 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://github.com/trending"
+        "url": "https://bckj.site"
       },
       {
         "categoryId": "global",
         "category": "寰宇前沿 // GLOBAL TECH",
         "time": "今日发布 // 05:01 UTC",
-        "title": "技术思潮：Best short but information dense books?",
-        "summary": "HackerNews 社区热榜头条（得分 418）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #418★ ]",
+        "title": "寰宇观察：关于 I Can't Afford to Quit Facebook 的全球架构演进思潮",
+        "summary": "HackerNews 社区热榜头条（得分 23）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
+        "specTag": "[ 社区热榜 #23★ ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://news.ycombinator.com/item?id=51109767"
+        "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/"
       },
       {
         "categoryId": "domestic",
         "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 05:01 UTC",
-        "title": "有孩子的家庭，今年冬天你们家仔生病了吗",
-        "summary": "来自国内极客社区的热议思潮（讨论度 92 节点：生活）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 92 条热议 ]",
+        "time": "今日发布 // 05:06 UTC",
+        "title": "[送终身 License] 支持语音输入和实时字幕的 Mac 翻译工作台，主要不想用沉浸式翻译了",
+        "summary": "来自国内极客社区的热议思潮（讨论度 78 节点：分享创造）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
+        "specTag": "[ 社区频段: 78 条热议 ]",
         "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1268656"
-      },
-      {
-        "categoryId": "observatory",
-        "category": "视界暗线 // OBSERVATORY",
-        "time": "今日发布 // 04:00 UTC",
-        "title": "Keycloak authentication bypass/account takeover 重大安全漏洞预警与防御拓扑",
-        "summary": "HackerNews 社区热榜头条（得分 305）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #305★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
-      },
-      {
-        "categoryId": "ai",
-        "category": "智子推演 // AI & PARADOX",
-        "time": "今日发布 // 05:59 UTC",
-        "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue 引发 引发",
-        "summary": "HackerNews 社区热榜头条（得分 178）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #178★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://emeraldbook.org/news/dec-2526-2/"
-      },
-      {
-        "categoryId": "global",
-        "category": "寰宇前沿 // GLOBAL TECH",
-        "time": "今日发布 // 05:01 UTC",
-        "title": "寰宇观察：关于 Unauthorized exfiltration from a testing environment 的全球架构演进思潮",
-        "summary": "HackerNews 社区热榜头条（得分 1592）。该议题引发全球架构师与开发者关于现代计算体系、开源生态与工程效率的深度论战。",
-        "specTag": "[ 社区热榜 #1592★ ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-      },
-      {
-        "categoryId": "domestic",
-        "category": "极客生态 // DOMESTIC DEV",
-        "time": "今日发布 // 05:01 UTC",
-        "title": "老婆的 iphone15 pro max 512 只剩下 10g 了",
-        "summary": "来自国内极客社区的热议思潮（讨论度 76 节点：iPhone）。折射出当下国内程序员在独立开发、日常生产力重构与工程落地中的真实呼声。",
-        "specTag": "[ 社区频段: 76 条热议 ]",
-        "linkText": "展开深度内参 ↳",
-        "url": "https://www.v2ex.com/t/1268677"
+        "url": "https://www.v2ex.com/t/1268781"
       }
     ],
     "categories": [
@@ -298,7 +298,7 @@
     "gems": [
       {
         "url": "https://github.com/lemomo-ai/lemo-opuscar",
-        "badge": "创意开源 · 34.5k★",
+        "badge": "创意开源 · 34.8k★",
         "badgeClass": "is-codepen",
         "rank": "开源力场实验室",
         "title": "lemo-opuscar // 创意力场实验室",
@@ -931,7 +931,7 @@
       {
         "name": "Meetily // 离线端侧AI会议助手",
         "desc": "隐私优先的本地端侧 AI 智能语音会议纪要与离线实时语音转录神器，100% 本地运算零云端泄露。",
-        "badge": "离线神兵 · 33.8k★",
+        "badge": "离线神兵 · 33.9k★",
         "categoryId": "local",
         "url": "https://github.com/Zackriya-Solutions/meetily",
         "launchText": "探查源码 ➔",
@@ -940,7 +940,7 @@
       {
         "name": "Awesome-Hacking // 极客开源神兵",
         "desc": "Awesome-Hacking // 极客网络抓包嗅探与逆向架构调试台，深入协议底层。",
-        "badge": "逆向兵刃 · 129.6k★",
+        "badge": "逆向兵刃 · 129.7k★",
         "categoryId": "geek",
         "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
         "launchText": "探查源码 ➔",
@@ -949,7 +949,7 @@
       {
         "name": "Spotube // 纯净流媒体音乐客户端",
         "desc": "纯净轻量开源流媒体音乐客户端，利用开放 API 获取无损音频流，桌面与移动双端通吃，内存占用极低。",
-        "badge": "天籁之源 · 51.6k★",
+        "badge": "天籁之源 · 51.7k★",
         "categoryId": "audio",
         "url": "https://github.com/team-spotube/spotube",
         "launchText": "探查源码 ➔",
@@ -967,7 +967,7 @@
       {
         "name": "Concat // 极客开源神兵",
         "desc": "Concat // 纯本地离线运行的生产力神兵，保障个人隐私与高速处理。",
-        "badge": "离线神兵 · 30.5k★",
+        "badge": "离线神兵 · 30.9k★",
         "categoryId": "local",
         "url": "https://github.com/jub0t/Concat",
         "launchText": "探查源码 ➔",
@@ -976,7 +976,7 @@
       {
         "name": "Ghidra // 软件逆向工程反编译架构",
         "desc": "由美国国家安全局开源的强大逆向工程套件。支持 x86/ARM/MIPS 全指令集反汇编与 C 语言高阶代码反编译还原。",
-        "badge": "逆向兵刃 · 104.3k★",
+        "badge": "逆向兵刃 · 104.4k★",
         "categoryId": "geek",
         "url": "https://github.com/NationalSecurityAgency/ghidra",
         "launchText": "探查源码 ➔",
